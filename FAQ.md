@@ -42,7 +42,7 @@ All configuration is stored in `~/.easiarr/`:
 
 ### Can I change the storage location?
 
-Yes! During setup, you can specify any path as your media root. Set the `MEDIA_ROOT` environment variable.
+Yes! During setup, you can specify any path as your media root. Set the `ROOT_DIR` environment variable.
 
 ### How do I update easiarr?
 

@@ -8,20 +8,19 @@ Complete reference of all environment variables used by easiarr.
 
 ### System
 
-| Variable     | Description                    | Default      |
-| ------------ | ------------------------------ | ------------ |
-| `MEDIA_ROOT` | Root path for media and config | `~/.easiarr` |
-| `PUID`       | User ID for containers         | `1000`       |
-| `PGID`       | Group ID for containers        | `1000`       |
-| `TZ`         | Timezone                       | `UTC`        |
-| `UMASK`      | File creation mask             | `022`        |
+| Variable   | Description                    | Default      |
+| ---------- | ------------------------------ | ------------ |
+| `ROOT_DIR` | Root path for media and config | `~/.easiarr` |
+| `PUID`     | User ID for containers         | `1000`       |
+| `PGID`     | Group ID for containers        | `1000`       |
+| `TZ`       | Timezone                       | `UTC`        |
+| `UMASK`    | File creation mask             | `022`        |
 
 ### easiarr
 
-| Variable          | Description             |
-| ----------------- | ----------------------- |
-| `EASIARR_VERSION` | Current easiarr version |
-| `LOCAL_DOCKER_IP` | Local Docker host IP    |
+| Variable          | Description          |
+| ----------------- | -------------------- |
+| `LOCAL_DOCKER_IP` | Local Docker host IP |
 
 ---
 

@@ -68,8 +68,7 @@ Environment variables and secrets.
 
 ```env
 # Directory Configuration
-MEDIA_ROOT=/path/to/media
-EASIARR_VERSION=0.0.12
+ROOT_DIR=/path/to/media
 
 # User/Group IDs
 PUID=1000
