@@ -56,16 +56,16 @@ docker compose up -d
 
 After starting, access your services at:
 
-| Service     | Port  | URL                        |
-| ----------- | ----- | -------------------------- |
-| Radarr      | 7878  | http://localhost:7878      |
-| Sonarr      | 8989  | http://localhost:8989      |
-| Prowlarr    | 9696  | http://localhost:9696      |
-| qBittorrent | 8080  | http://localhost:8080      |
-| Jellyfin    | 8096  | http://localhost:8096      |
-| Plex        | 32400 | http://localhost:32400/web |
-| Homepage    | 3009  | http://localhost:3009      |
-| Portainer   | 9000  | http://localhost:9000      |
+| Service     | Port  | URL                          |
+| ----------- | ----- | ---------------------------- |
+| Radarr      | 7878  | <http://localhost:7878>      |
+| Sonarr      | 8989  | <http://localhost:8989>      |
+| Prowlarr    | 9696  | <http://localhost:9696>      |
+| qBittorrent | 8080  | <http://localhost:8080>      |
+| Jellyfin    | 8096  | <http://localhost:8096>      |
+| Plex        | 32400 | <http://localhost:32400/web> |
+| Homepage    | 3009  | <http://localhost:3009>      |
+| Portainer   | 9000  | <http://localhost:9000>      |
 
 ---
 
