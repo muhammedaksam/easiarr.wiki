@@ -280,7 +280,7 @@ easiarr includes its own utility container for Homepage integration:
 ### Features
 
 - 📊 Exposes easiarr configuration to Homepage
-- 🔖 Serves bookmarks.html
+- 🔖 Serves bookmark files (local and remote URLs)
 - 📁 Static file server
 
 ### Configuration
@@ -288,7 +288,9 @@ easiarr includes its own utility container for Homepage integration:
 ```yaml
 Port: 3010 (external) → 8080 (internal)
 Config: ~/.easiarr/config.json
-Bookmarks: ~/.easiarr/bookmarks.html
+Bookmarks:
+  - ~/.easiarr/bookmarks-local.html # Local URLs
+  - ~/.easiarr/bookmarks-remote.html # Traefik URLs (if enabled)
 ```
 
 ### Homepage Widget

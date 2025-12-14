@@ -14,7 +14,8 @@ easiarr stores configuration in `~/.easiarr/`:
 ├── docker-compose.yml       # Generated Docker Compose
 ├── .env                     # Environment variables
 ├── .migrations.json         # Migration tracking
-├── bookmarks.html           # Homepage bookmarks
+├── bookmarks-local.html     # Local URL bookmarks
+├── bookmarks-remote.html    # Traefik domain bookmarks (if enabled)
 └── backups/                 # Configuration backups
     └── config.json.backup
 ```
