@@ -35,6 +35,19 @@ Complete reference of all environment variables used by easiarr.
 
 ## Application-Specific
 
+### Servarr API Keys
+
+All \*arr applications use the pattern `API_KEY_<APPNAME>`:
+
+| Variable           | Description      | Auto-Generated |
+| ------------------ | ---------------- | -------------- |
+| `API_KEY_RADARR`   | Radarr API key   | ✅             |
+| `API_KEY_SONARR`   | Sonarr API key   | ✅             |
+| `API_KEY_LIDARR`   | Lidarr API key   | ✅             |
+| `API_KEY_READARR`  | Readarr API key  | ✅             |
+| `API_KEY_BAZARR`   | Bazarr API key   | ✅             |
+| `API_KEY_PROWLARR` | Prowlarr API key | ✅             |
+
 ### qBittorrent
 
 | Variable               | Description    | Default   |
