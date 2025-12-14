@@ -1,6 +1,6 @@
 # 📦 Applications Overview
 
-easiarr supports **41 applications** across **10 categories**, providing a complete media server ecosystem.
+easiarr supports **47 applications** across **10 categories**, providing a complete media server ecosystem.
 
 ---
 

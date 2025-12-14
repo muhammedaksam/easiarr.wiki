@@ -69,7 +69,7 @@ easiarr is a terminal-based wizard that generates optimized Docker Compose confi
 
 ## 📊 Supported Applications
 
-easiarr supports **41 applications** organized into **10 categories**:
+easiarr supports **47 applications** organized into **10 categories**:
 
 | Category               | Apps                                                                                                                 |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------- |
