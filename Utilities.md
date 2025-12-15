@@ -94,6 +94,27 @@ Config: /config
 3. Configure search schedules
 4. Monitor search progress
 
+### Homepage Widget
+
+easiarr configures Huntarr widget automatically:
+
+```yaml
+widget:
+  type: customapi
+  url: http://huntarr:9705/api/version
+  mappings:
+    - field: version
+      label: Version
+```
+
+### API
+
+Huntarr exposes a minimal API:
+
+| Endpoint       | Auth | Description                    |
+| -------------- | ---- | ------------------------------ |
+| `/api/version` | None | Returns `{"version": "x.x.x"}` |
+
 ---
 
 ## Unpackerr
