@@ -13,6 +13,12 @@ easiarr uses **Gluetun** to route container traffic through a VPN. This guide co
 - Port forwarding setup
 - Troubleshooting
 
+> [!IMPORTANT]
+> **Incoming vs. Outgoing VPN**
+>
+> - **This Page (Gluetun)**: Configures an **outgoing** VPN connection for your containers (e.g., qBittorrent) to hide your IP address and ensure privacy when downloading.
+> - **Remote Access (WARP)**: If you want to connect **into** your home network from outside (e.g., from your phone), use the [[Cloudflare-Tunnel-Setup#zero-trust-vpn-warp|Zero Trust VPN]] feature instead.
+
 ---
 
 ## Quick Setup

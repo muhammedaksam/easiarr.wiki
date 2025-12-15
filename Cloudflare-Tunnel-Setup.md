@@ -32,12 +32,13 @@ Cloudflare Tunnel creates an encrypted connection from your server to Cloudflare
 
 ### Required Permissions
 
-| Permission                               | Scope        | Purpose               |
-| ---------------------------------------- | ------------ | --------------------- |
-| `Account:Account Settings:Read`          | All Accounts | Read account info     |
-| `Account:Cloudflare Tunnel:Edit`         | All Accounts | Create/manage tunnels |
-| `Zone:DNS:Edit`                          | All Zones    | Create DNS records    |
-| `Account:Access: Apps and Policies:Edit` | All Accounts | Optional: Email auth  |
+| Permission                               | Scope        | Purpose                |
+| ---------------------------------------- | ------------ | ---------------------- |
+| `Account:Account Settings:Read`          | All Accounts | Read account info      |
+| `Account:Cloudflare Tunnel:Edit`         | All Accounts | Create/manage tunnels  |
+| `Zone:DNS:Edit`                          | All Zones    | Create DNS records     |
+| `Account:Zero Trust:Edit`                | All Accounts | **VPN & Device Setup** |
+| `Account:Access: Apps and Policies:Edit` | All Accounts | Emails & Policies      |
 
 ### Steps
 
@@ -77,9 +78,32 @@ easiarr provides a fully automated Cloudflare Tunnel setup wizard.
 3. ✅ **Creates a new tunnel** named `easiarr-{domain}`
 4. ✅ **Configures ingress rules** for all enabled apps
 5. ✅ **Creates DNS CNAME records** for each app
-6. ✅ **Optionally sets up Cloudflare Access** with email authentication
-7. ✅ **Saves tunnel token** to `.env`
-8. ✅ **Adds cloudflared** to your Docker Compose
+6. ✅ **Configures Zero Trust VPN** (optional private network access)
+7. ✅ **Sets up Device Enrollment** (if email provided)
+8. ✅ **Optionally sets up Cloudflare Access** with email authentication
+9. ✅ **Saves tunnel token** to `.env`
+10. ✅ **Adds cloudflared** to your Docker Compose
+
+---
+
+## 🛡️ Zero Trust VPN (WARP)
+
+easiarr enables you to access your **entire private network** securely from anywhere using the Cloudflare WARP client, without exposing any ports.
+
+### How It Works
+
+1. **Tunnel Route**: easiarr adds a private network route (e.g., `192.168.1.0/24`) to your tunnel.
+2. **Device Enrollment**: easiarr creates a policy allowing you to enroll your devices into your Zero Trust organization.
+3. **WARP Client**: You connect via the WARP client on your phone/laptop.
+4. **Result**: You can access local IPs (e.g., `http://192.168.1.50:8080`) directly from anywhere, as if you were home.
+
+### Setting Up Clients
+
+1. **Install Cloudflare WARP** on your device ([Download](https://1.1.1.1/)).
+2. Go to **Settings** → **Account** → **Login with Cloudflare Zero Trust**.
+3. Enter your organization name (usually your Cloudflare account name, check [One Dash](https://one.dash.cloudflare.com/)).
+4. Login with your email (must be one of the allowed emails from setup).
+5. Connect!
 
 ---
 
