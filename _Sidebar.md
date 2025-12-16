@@ -26,6 +26,7 @@
 
 - [[Indexers]]
 - [[Download-Clients]]
+- [[Slskd-Soularr]]
 
 #### Media Servers
 

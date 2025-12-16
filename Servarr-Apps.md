@@ -103,6 +103,7 @@ Media: /data/media/tv
 - Multiple quality profiles
 - Metadata fetching (MusicBrainz)
 - Integration with music indexers
+- **Soulseek integration** via Slskd + Soularr
 
 ### Configuration
 
@@ -115,6 +116,17 @@ Media: /data/media/music
 ### Prowlarr Categories
 
 Lidarr syncs with Prowlarr using category ID `3000` (Audio).
+
+### Slskd/Soularr Integration
+
+For music that's hard to find on traditional indexers, enable **Slskd** and **Soularr**:
+
+1. Enable both apps in **App Manager**
+2. Set `USERNAME_SOULSEEK` and `PASSWORD_SOULSEEK` in `.env`
+3. Run **Full Auto Setup** to generate configs
+4. Soularr automatically searches Soulseek for Lidarr's wanted albums
+
+📖 See [[Slskd-Soularr]] for detailed setup.
 
 ---
 

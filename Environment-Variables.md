@@ -71,6 +71,16 @@ All \*arr applications use the pattern `API_KEY_<APPNAME>`:
 | `PORTAINER_API_KEY` | API key for widgets |
 | `PORTAINER_ENV`     | Environment ID      |
 
+### Slskd / Soularr
+
+| Variable            | Description                    | Required |
+| ------------------- | ------------------------------ | -------- |
+| `USERNAME_SOULSEEK` | Soulseek network username      | ✅       |
+| `PASSWORD_SOULSEEK` | Soulseek network password      | ✅       |
+| `API_KEY_SLSKD`     | Slskd API key (auto-generated) | Auto     |
+
+> **Note**: `USERNAME_GLOBAL` and `PASSWORD_GLOBAL` are used for Slskd's web UI.
+
 ---
 
 ## VPN (Gluetun)

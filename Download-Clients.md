@@ -6,10 +6,14 @@ Download clients handle the actual downloading of content found by your \*arr ap
 
 ## Overview
 
-| App             | Type       | Port | Protocol |
-| --------------- | ---------- | ---- | -------- |
-| **qBittorrent** | BitTorrent | 8080 | Torrent  |
-| **SABnzbd**     | Usenet     | 8081 | NZB      |
+| App             | Type                | Port | Protocol |
+| --------------- | ------------------- | ---- | -------- |
+| **qBittorrent** | BitTorrent          | 8080 | Torrent  |
+| **SABnzbd**     | Usenet              | 8081 | NZB      |
+| **Slskd**       | Soulseek P2P        | 5030 | Soulseek |
+| **Soularr**     | Lidarr→Slskd bridge | -    | API      |
+
+> **Music Downloads**: For Slskd and Soularr setup, see [[Slskd-Soularr]].
 
 ---
 
