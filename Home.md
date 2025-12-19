@@ -8,7 +8,7 @@ Welcome to the official **easiarr** wiki! This is your comprehensive guide to se
 
 ## 🚀 What is easiarr?
 
-easiarr is a terminal-based wizard that generates optimized Docker Compose configurations for your complete media server stack. It follows best practices from [TRaSH Guides](https://trash-guides.info/) and supports **41+ applications** across 10 categories.
+easiarr is a terminal-based wizard that generates optimized Docker Compose configurations for your complete media server stack. It follows best practices from [TRaSH Guides](https://trash-guides.info/) and supports **49 applications** across 10 categories.
 
 ### ✨ Key Features
 
@@ -17,11 +17,15 @@ easiarr is a terminal-based wizard that generates optimized Docker Compose confi
 | 📦 **Quick Setup Wizard**        | Get started in minutes with a guided setup flow           |
 | 🐳 **Docker Compose Generation** | Automatically generates optimized `docker-compose.yml`    |
 | ✅ **TRaSH Guides Compliant**    | Follows best practices for folder structure and hardlinks |
+| 🔄 **Recyclarr & Profilarr**     | Automated TRaSH Guides profile sync                       |
 | 🎮 **Container Control**         | Start, stop, and restart containers directly from the TUI |
+| 📋 **Container Logs Viewer**     | View and save Docker container logs from the TUI          |
 | ⚙️ **App Management**            | Add or remove apps from your stack with ease              |
 | 💾 **Persistent Configuration**  | Settings saved to `~/.easiarr/config.json`                |
+| 🔀 **Reverse Proxy**             | Traefik or Caddy support with automatic SSL               |
 | ☁️ **Cloudflare Tunnel**         | Secure external access without port forwarding            |
 | 🛡️ **VPN Support**               | Route containers through VPN via Gluetun                  |
+| 🖥️ **Unraid Support**            | Automatic OS detection and compatibility                  |
 
 ---
 
@@ -52,6 +56,7 @@ easiarr is a terminal-based wizard that generates optimized Docker Compose confi
 - [[TRaSH-Guides-Integration]] - Quality profiles and best practices
 - [[VPN-Configuration]] - Route traffic through VPN
 - [[Traefik-Setup]] - Reverse proxy configuration
+- [[Caddy-Setup]] - Alternative reverse proxy
 
 ### Reference
 
@@ -69,20 +74,20 @@ easiarr is a terminal-based wizard that generates optimized Docker Compose confi
 
 ## 📊 Supported Applications
 
-easiarr supports **47 applications** organized into **10 categories**:
+easiarr supports **49 applications** organized into **10 categories**:
 
-| Category               | Apps                                                                                                                 |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| **Servarr**            | Radarr, Sonarr, Lidarr, Readarr, Bazarr, Mylar3, Whisparr, Audiobookshelf                                            |
-| **Indexers**           | Prowlarr, Jackett, FlareSolverr                                                                                      |
-| **Download Clients**   | qBittorrent, SABnzbd                                                                                                 |
-| **Media Servers**      | Plex, Jellyfin, Tautulli, Tdarr                                                                                      |
-| **Request Management** | Overseerr, Jellyseerr                                                                                                |
-| **Dashboards**         | Homepage, Homarr, Heimdall                                                                                           |
-| **Utilities**          | Portainer, Huntarr, Unpackerr, FileBot, Chromium, Guacamole, DDNS-Updater                                            |
-| **VPN**                | Gluetun                                                                                                              |
-| **Monitoring**         | Grafana, Prometheus, Dozzle, Uptime Kuma                                                                             |
-| **Infrastructure**     | Traefik, Cloudflared, Traefik Certs Dumper, CrowdSec, Headscale, Headplane, Tailscale, Authentik, PostgreSQL, Valkey |
+| Category               | Apps                                                                                                                        |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Servarr**            | Radarr, Sonarr, Lidarr, Readarr, Bazarr, Mylar3, Whisparr, Audiobookshelf                                                   |
+| **Indexers**           | Prowlarr, Jackett, FlareSolverr                                                                                             |
+| **Download Clients**   | qBittorrent, SABnzbd                                                                                                        |
+| **Media Servers**      | Plex, Jellyfin, Tautulli, Tdarr                                                                                             |
+| **Request Management** | Overseerr, Jellyseerr                                                                                                       |
+| **Dashboards**         | Homepage, Homarr, Heimdall                                                                                                  |
+| **Utilities**          | Portainer, Huntarr, Unpackerr, Recyclarr, Profilarr, FileBot, Chromium, Guacamole, DDNS-Updater                             |
+| **VPN**                | Gluetun                                                                                                                     |
+| **Monitoring**         | Grafana, Prometheus, Dozzle, Uptime Kuma                                                                                    |
+| **Infrastructure**     | Traefik, Caddy, Cloudflared, Traefik Certs Dumper, CrowdSec, Headscale, Headplane, Tailscale, Authentik, PostgreSQL, Valkey |
 
 ---
 

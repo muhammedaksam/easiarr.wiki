@@ -27,20 +27,56 @@ easiarr implements TRaSH recommendations automatically:
 | **Hardlinks**        | Same filesystem for downloads and media |
 | **Permissions**      | PUID/PGID groups (13000)                |
 | **Network**          | Optimized container networking          |
-
-### Quality Profiles
-
-Import TRaSH quality profiles via:
-
-1. **App Configurator** from main menu
-2. Select your \*arr app
-3. Choose **Import TRaSH Profiles**
+| **Profile Sync**     | Recyclarr or Profilarr integration      |
 
 ---
 
-## 📁 Folder Structure
+## 🔄 Profile Sync Options
 
-easiarr uses the TRaSH-recommended folder structure:
+easiarr supports two methods for syncing TRaSH Guides profiles to your \*arr apps:
+
+### Recyclarr (CLI-based)
+
+Recyclarr is a command-line tool that syncs quality profiles and custom formats.
+
+- **Type**: CLI application (runs on schedule or manually)
+- **Configuration**: YAML file (`recyclarr.yml`)
+- **Setup**: Main Menu → **Recyclarr Setup**
+
+Features:
+
+- 📋 Profile selection from TRaSH Guides presets
+- ⏰ Scheduled sync via cron
+- 🔧 Full customization via YAML
+
+### Profilarr (Web UI)
+
+Profilarr provides a web interface for managing TRaSH Guides profiles.
+
+- **Type**: Web application
+- **Port**: 6868
+- **Setup**: Auto-configured during Full Auto Setup
+
+Features:
+
+- 🌐 Web-based UI for profile management
+- 🔗 Direct \*arr app connections
+- 📊 Visual profile comparison
+- 🔄 One-click sync
+
+### Comparison
+
+| Feature        | Recyclarr       | Profilarr       |
+| -------------- | --------------- | --------------- |
+| Interface      | CLI             | Web UI          |
+| Configuration  | YAML file       | Web forms       |
+| Auto-setup     | ✅ Yes          | ✅ Yes          |
+| Scheduled sync | ✅ Cron-based   | ✅ Built-in     |
+| Custom formats | ✅ Full support | ✅ Full support |
+
+---
+
+### Quality Profiles
 
 ```
 /your/media/root/

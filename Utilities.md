@@ -11,6 +11,8 @@ Utility applications enhance and extend your media server stack with automation,
 | **Portainer**    | Docker container management UI         | 9000 |
 | **Huntarr**      | Missing content manager for \*arr apps | 9705 |
 | **Unpackerr**    | Archive extraction for \*arr apps      | 5656 |
+| **Recyclarr**    | TRaSH Guides profile sync (CLI)        | N/A  |
+| **Profilarr**    | TRaSH Guides profile sync (Web UI)     | 6868 |
 | **FileBot**      | Media file renaming and automator      | 5452 |
 | **Chromium**     | Web browser for secure remote browsing | 3000 |
 | **Guacamole**    | Clientless remote desktop gateway      | 8080 |
@@ -147,6 +149,100 @@ When indexers provide content as RAR archives:
 3. Extracts to same location
 4. \*arr app imports the extracted files
 5. Unpackerr cleans up
+
+---
+
+## Recyclarr
+
+<a id="recyclarr"></a>
+
+**TRaSH Guides profile sync (CLI)** - Command-line tool for syncing quality profiles.
+
+### Features
+
+- 📋 Import TRaSH Guides quality profiles
+- 🔧 Full YAML configuration
+- ⏰ Scheduled sync via cron
+- 📊 Custom format support
+- 🔄 Supports Radarr and Sonarr
+
+### Configuration
+
+```yaml
+Port: N/A (CLI tool, no web UI)
+Config: /config/recyclarr.yml
+```
+
+### Setup
+
+1. Enable Recyclarr in app selection
+2. Go to Main Menu → **Recyclarr Setup**
+3. Select desired quality profiles
+4. Save configuration
+
+### Auto-Generated Config
+
+easiarr generates `recyclarr.yml` based on your selections:
+
+```yaml
+radarr:
+  main:
+    base_url: http://radarr:7878
+    api_key: !env_var API_KEY_RADARR
+    include:
+      - template: radarr-quality-definition-movie
+      - template: radarr-quality-profile-hd-bluray-web
+```
+
+📖 [Recyclarr Documentation](https://recyclarr.dev/)
+
+---
+
+## Profilarr
+
+<a id="profilarr"></a>
+
+**TRaSH Guides profile sync (Web UI)** - Visual interface for managing profiles.
+
+### Features
+
+- 🌐 Web-based management UI
+- 🔗 Direct \*arr app connections
+- 📊 Profile comparison view
+- 🔄 One-click sync
+- 📦 Supports Radarr and Sonarr
+
+### Configuration
+
+```yaml
+Port: 6868
+Config: /config
+```
+
+### Setup
+
+Profilarr is auto-configured during Full Auto Setup:
+
+1. Authentication with global credentials
+2. Automatic Radarr/Sonarr connection
+3. API key saved to `.env`
+
+### Access
+
+- **URL**: `http://localhost:6868`
+- **Username**: Global username
+- **Password**: Global password
+
+### Homepage Widget
+
+```yaml
+widget:
+  type: profilarr
+  url: http://profilarr:6868
+  key: ${API_KEY_PROFILARR}
+```
+
+📖 [Profilarr on GitHub](https://github.com/santiagosayshey/profilarr)
 
 ---
 

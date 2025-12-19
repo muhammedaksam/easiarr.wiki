@@ -9,6 +9,7 @@ Infrastructure applications provide networking, authentication, and core service
 | App                      | Description                     | Port   |
 | ------------------------ | ------------------------------- | ------ |
 | **Traefik**              | Reverse proxy and load balancer | 80/443 |
+| **Caddy**                | Automatic HTTPS reverse proxy   | 80/443 |
 | **Cloudflared**          | Cloudflare Tunnel client        | -      |
 | **Traefik Certs Dumper** | Certificate extraction          | -      |
 | **CrowdSec**             | Intrusion prevention            | 8080   |
@@ -56,6 +57,42 @@ Docker: /var/run/docker.sock
 ### See Also
 
 For detailed setup, see [[Traefik-Setup]].
+
+---
+
+## Caddy
+
+<a id="caddy"></a>
+
+**Automatic HTTPS reverse proxy** - Simple, automatic SSL.
+
+### Features
+
+- 🔐 Automatic HTTPS via Let's Encrypt
+- 📝 Simple Caddyfile configuration
+- ⚡ HTTP/3 support
+- 🔄 Automatic certificate renewal
+
+### Configuration
+
+```yaml
+Ports:
+  - 80 (HTTP)
+  - 443 (HTTPS)
+  - 443/udp (HTTP/3)
+Config: /etc/caddy/Caddyfile
+Data: /data
+```
+
+### When to Choose Caddy
+
+- Simpler setup requirements
+- Lower resource usage
+- Prefer file-based configuration
+
+### See Also
+
+For detailed setup, see [[Caddy-Setup]].
 
 ---
 
@@ -330,5 +367,6 @@ Request → Cloudflared → Traefik → Authentik (verify) → Service
 ## 🔗 Related
 
 - [[Traefik-Setup]] - Detailed Traefik configuration
+- [[Caddy-Setup]] - Caddy reverse proxy setup
 - [[Cloudflare-Tunnel-Setup]] - Cloudflare Tunnel setup
 - [[VPN]] - Gluetun VPN routing

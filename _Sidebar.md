@@ -54,6 +54,7 @@
 - [[TRaSH-Guides-Integration]]
 - [[VPN-Configuration]]
 - [[Traefik-Setup]]
+- [[Caddy-Setup]]
 
 ---
 
