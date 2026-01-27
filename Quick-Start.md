@@ -46,7 +46,7 @@ From the main menu:
 Or manually:
 
 ```bash
-cd ~/.easiarr
+cd ~/.config/easiarr
 docker compose up -d
 ```
 

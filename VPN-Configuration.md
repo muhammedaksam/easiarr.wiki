@@ -29,7 +29,7 @@ From **App Manager**, add **Gluetun** to your stack.
 
 ### 2. Configure Provider
 
-Set environment variables in `~/.easiarr/.env`:
+Set environment variables in `~/.config/easiarr/.env`:
 
 ```env
 VPN_SERVICE_PROVIDER=mullvad
@@ -47,7 +47,7 @@ Main Menu → Generate docker-compose.yml
 ### 4. Start Stack
 
 ```bash
-cd ~/.easiarr
+cd ~/.config/easiarr
 docker compose up -d
 ```
 
@@ -124,7 +124,7 @@ USERNAME_VPN=your-username
 PASSWORD_VPN=your-password
 ```
 
-Place your `.ovpn` file in `~/.easiarr/config/gluetun/`.
+Place your `.ovpn` file in `~/.config/easiarr/config/gluetun/`.
 
 ---
 

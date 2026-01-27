@@ -178,7 +178,7 @@ Config: /config
 1. In Plex, go to **Settings → Account**
 2. Or find in `Preferences.xml`:
    ```bash
-   grep PlexOnlineToken ~/.easiarr/config/plex/Library/Application\ Support/Plex\ Media\ Server/Preferences.xml
+   grep PlexOnlineToken ~/.config/easiarr/config/plex/Library/Application\ Support/Plex\ Media\ Server/Preferences.xml
    ```
 
 ---

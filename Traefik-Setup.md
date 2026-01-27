@@ -24,7 +24,7 @@ From **App Manager**, add **Traefik** to your stack.
 
 ### 2. Set Domain
 
-Configure your domain in `~/.easiarr/.env`:
+Configure your domain in `~/.config/easiarr/.env`:
 
 ```env
 CLOUDFLARE_DNS_ZONE=example.com
@@ -39,7 +39,7 @@ Main Menu → Generate docker-compose.yml
 ### 4. Start Stack
 
 ```bash
-cd ~/.easiarr
+cd ~/.config/easiarr
 docker compose up -d
 ```
 
@@ -47,7 +47,7 @@ docker compose up -d
 
 ## 📁 Configuration Files
 
-easiarr generates Traefik configuration in `~/.easiarr/config/traefik/`:
+easiarr generates Traefik configuration in `~/.config/easiarr/config/traefik/`:
 
 ```
 traefik/

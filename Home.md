@@ -21,7 +21,7 @@ easiarr is a terminal-based wizard that generates optimized Docker Compose confi
 | 🎮 **Container Control**         | Start, stop, and restart containers directly from the TUI |
 | 📋 **Container Logs Viewer**     | View and save Docker container logs from the TUI          |
 | ⚙️ **App Management**            | Add or remove apps from your stack with ease              |
-| 💾 **Persistent Configuration**  | Settings saved to `~/.easiarr/config.json`                |
+| 💾 **Persistent Configuration**  | Settings saved to `~/.config/easiarr/config.json`                |
 | 🔀 **Reverse Proxy**             | Traefik or Caddy support with automatic SSL               |
 | ☁️ **Cloudflare Tunnel**         | Secure external access without port forwarding            |
 | 🛡️ **VPN Support**               | Route containers through VPN via Gluetun                  |

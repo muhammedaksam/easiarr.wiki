@@ -48,7 +48,7 @@ Run **Homepage Setup** to regenerate configuration.
 
 ### Configuration Files
 
-Located in `~/.easiarr/config/homepage/`:
+Located in `~/.config/easiarr/config/homepage/`:
 
 | File             | Purpose                          |
 | ---------------- | -------------------------------- |
@@ -228,7 +228,7 @@ If configuration gets out of sync:
 
 To customize beyond easiarr's automation:
 
-1. Edit files in `~/.easiarr/config/homepage/`
+1. Edit files in `~/.config/easiarr/config/homepage/`
 2. easiarr preserves custom sections
 3. Restart Homepage to apply changes
 

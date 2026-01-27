@@ -110,10 +110,10 @@ easiarr
 
 ## Configuration Directory
 
-easiarr stores its configuration in `~/.easiarr/`:
+easiarr stores its configuration in `~/.config/easiarr/`:
 
 ```
-~/.easiarr/
+~/.config/easiarr/
 ├── config.json          # Your easiarr configuration
 ├── docker-compose.yml   # Generated Docker Compose file
 ├── .env                 # Environment variables and secrets

@@ -21,14 +21,14 @@ Common issues and solutions for easiarr and \*arr applications.
 2. **Verify permissions**:
 
    ```bash
-   ls -la ~/.easiarr/config/<app>/
+   ls -la ~/.config/easiarr/config/<app>/
    # Should be owned by PUID:PGID
    ```
 
 3. **Fix permissions**:
 
    ```bash
-   sudo chown -R 1000:1000 ~/.easiarr/config/
+   sudo chown -R 1000:1000 ~/.config/easiarr/config/
    ```
 
 4. **Check disk space**:
@@ -96,7 +96,7 @@ Common issues and solutions for easiarr and \*arr applications.
 1. **Start the app first** - API key is generated on first run
 2. **Check config file exists**:
    ```bash
-   cat ~/.easiarr/config/radarr/config.xml | grep ApiKey
+   cat ~/.config/easiarr/config/radarr/config.xml | grep ApiKey
    ```
 3. **Restart the container**
 
@@ -122,7 +122,7 @@ Common issues and solutions for easiarr and \*arr applications.
 
 3. **Create directory**:
    ```bash
-   mkdir -p ~/.easiarr/data/media/movies
+   mkdir -p ~/.config/easiarr/data/media/movies
    ```
 
 ---
@@ -308,8 +308,8 @@ Common issues and solutions for easiarr and \*arr applications.
 1. **Verify same filesystem**:
 
    ```bash
-   df ~/.easiarr/data/torrents
-   df ~/.easiarr/data/media
+   df ~/.config/easiarr/data/torrents
+   df ~/.config/easiarr/data/media
    # Should be same filesystem
    ```
 

@@ -32,7 +32,7 @@ easiarr is built with Bun and requires it to run. Bun is fast to install and lig
 
 ### Where are my files stored?
 
-All configuration is stored in `~/.easiarr/`:
+All configuration is stored in `~/.config/easiarr/`:
 
 - `config.json` - easiarr configuration
 - `docker-compose.yml` - Generated Docker Compose
@@ -66,7 +66,7 @@ From the main menu:
 Or manually:
 
 ```bash
-cd ~/.easiarr
+cd ~/.config/easiarr
 docker compose pull
 docker compose up -d
 ```
@@ -206,21 +206,21 @@ Hardlinks aren't working. Ensure:
 
 ```bash
 # Backup configuration
-cp -r ~/.easiarr/config ~/.easiarr/config.backup
+cp -r ~/.config/easiarr/config ~/.config/easiarr/config.backup
 
 # Backup easiarr settings
-cp ~/.easiarr/config.json ~/.easiarr/config.json.backup
+cp ~/.config/easiarr/config.json ~/.config/easiarr/config.json.backup
 ```
 
 ### How do I restore from backup?
 
 ```bash
 # Stop containers
-cd ~/.easiarr && docker compose down
+cd ~/.config/easiarr && docker compose down
 
 # Restore
-cp -r ~/.easiarr/config.backup/* ~/.easiarr/config/
-cp ~/.easiarr/config.json.backup ~/.easiarr/config.json
+cp -r ~/.config/easiarr/config.backup/* ~/.config/easiarr/config/
+cp ~/.config/easiarr/config.json.backup ~/.config/easiarr/config.json
 
 # Start containers
 docker compose up -d
@@ -228,7 +228,7 @@ docker compose up -d
 
 ### How do I migrate to a new server?
 
-1. Backup entire `~/.easiarr/` directory
+1. Backup entire `~/.config/easiarr/` directory
 2. Copy to new server
 3. Install easiarr on new server
 4. Run `docker compose up -d`

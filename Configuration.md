@@ -6,10 +6,10 @@ Complete reference for easiarr configuration files and options.
 
 ## Configuration Files
 
-easiarr stores configuration in `~/.easiarr/`:
+easiarr stores configuration in `~/.config/easiarr/` (following the [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/latest/)):
 
 ```
-~/.easiarr/
+~/.config/easiarr/
 ├── config.json              # Main configuration
 ├── docker-compose.yml       # Generated Docker Compose
 ├── .env                     # Environment variables
@@ -19,6 +19,9 @@ easiarr stores configuration in `~/.easiarr/`:
 └── backups/                 # Configuration backups
     └── config.json.backup
 ```
+
+> [!NOTE]
+> **Migrating from v1.2.5 or earlier?** easiarr will automatically migrate your config from `~/.easiarr/` to `~/.config/easiarr/` on first run.
 
 ---
 
@@ -237,7 +240,7 @@ apiKeyMeta: {
 easiarr creates backups before modifications:
 
 ```
-~/.easiarr/backups/
+~/.config/easiarr/backups/
 ├── config.json.backup
 ├── docker-compose.yml.backup
 └── ...
@@ -246,13 +249,13 @@ easiarr creates backups before modifications:
 ### Manual Backup
 
 ```bash
-cp ~/.easiarr/config.json ~/.easiarr/backups/config.json.$(date +%Y%m%d)
+cp ~/.config/easiarr/config.json ~/.config/easiarr/backups/config.json.$(date +%Y%m%d)
 ```
 
 ### Restore
 
 ```bash
-cp ~/.easiarr/backups/config.json.backup ~/.easiarr/config.json
+cp ~/.config/easiarr/backups/config.json.backup ~/.config/easiarr/config.json
 ```
 
 ---

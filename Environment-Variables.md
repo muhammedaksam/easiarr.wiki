@@ -10,7 +10,7 @@ Complete reference of all environment variables used by easiarr.
 
 | Variable   | Description                    | Default      |
 | ---------- | ------------------------------ | ------------ |
-| `ROOT_DIR` | Root path for media and config | `~/.easiarr` |
+| `ROOT_DIR` | Root path for media and config | `~/.config/easiarr` |
 | `PUID`     | User ID for containers         | `1000`       |
 | `PGID`     | Group ID for containers        | `1000`       |
 | `TZ`       | Timezone                       | `UTC`        |
@@ -218,7 +218,7 @@ Many variables are set through the TUI wizards.
 
 ### Via .env file
 
-Edit `~/.easiarr/.env`:
+Edit `~/.config/easiarr/.env`:
 
 ```env
 VPN_SERVICE_PROVIDER=mullvad

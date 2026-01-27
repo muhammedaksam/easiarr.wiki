@@ -404,10 +404,10 @@ easiarr includes its own utility container for Homepage integration:
 
 ```yaml
 Port: 3010 (external) → 8080 (internal)
-Config: ~/.easiarr/config.json
+Config: ~/.config/easiarr/config.json
 Bookmarks:
-  - ~/.easiarr/bookmarks-local.html # Local URLs
-  - ~/.easiarr/bookmarks-remote.html # Traefik URLs (if enabled)
+  - ~/.config/easiarr/bookmarks-local.html # Local URLs
+  - ~/.config/easiarr/bookmarks-remote.html # Traefik URLs (if enabled)
 ```
 
 ### Homepage Widget
