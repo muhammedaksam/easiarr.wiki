@@ -13,6 +13,7 @@ Utility applications enhance and extend your media server stack with automation,
 | **Unpackerr**    | Archive extraction for \*arr apps      | 5656 |
 | **Recyclarr**    | TRaSH Guides profile sync (CLI)        | N/A  |
 | **Profilarr**    | TRaSH Guides profile sync (Web UI)     | 6868 |
+| **Maintainerr**  | Automated media cleanup manager        | 6246 |
 | **FileBot**      | Media file renaming and automator      | 5452 |
 | **Chromium**     | Web browser for secure remote browsing | 3000 |
 | **Guacamole**    | Clientless remote desktop gateway      | 8080 |
@@ -243,6 +244,73 @@ widget:
 ```
 
 📖 [Profilarr on GitHub](https://github.com/santiagosayshey/profilarr)
+
+---
+
+## Maintainerr
+
+<a id="maintainerr"></a>
+
+**Automated media cleanup manager** - Manages Plex library cleanup with rule-based automation.
+
+### Features
+
+- 📚 Collection-based media management
+- 🔧 Flexible rule system
+- 🔗 Plex, Radarr, Sonarr, Overseerr, Tautulli integration
+- 🗑️ Automated cleanup actions
+- 📊 Web-based UI
+- ⏰ Scheduled rule execution
+
+### Configuration
+
+```yaml
+Port: 6246
+Database: SQLite (embedded)
+```
+
+### Setup
+
+Maintainerr is auto-configured during Full Auto Setup:
+
+1. API key generation
+2. Automatic Plex connection (discovers servers from token)
+3. Radarr and Sonarr connection configuration
+
+### Access
+
+- **URL**: `http://localhost:6246`
+
+### Integrations
+
+Maintainerr can connect to:
+
+| Service   | Description                  |
+| --------- | ---------------------------- |
+| Plex      | Media library to manage      |
+| Radarr    | Movie removal actions        |
+| Sonarr    | TV show removal actions      |
+| Overseerr | Request status integration   |
+| Tautulli  | Viewing statistics for rules |
+
+### Environment Variables
+
+| Variable              | Description         |
+| --------------------- | ------------------- |
+| `API_KEY_MAINTAINERR` | Maintainerr API key |
+
+### Homepage Widget
+
+```yaml
+widget:
+  type: customapi
+  url: http://maintainerr:6246/api/settings/version
+  mappings:
+    - field: version
+      label: Version
+```
+
+📖 [Maintainerr on GitHub](https://github.com/Maintainerr/Maintainerr)
 
 ---
 

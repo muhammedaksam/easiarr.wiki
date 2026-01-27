@@ -14,7 +14,7 @@ easiarr supports **47 applications** across **10 categories**, providing a compl
 | [[Media-Servers]]         | 4     | Streaming servers and transcoding                |
 | **Request Management**    | 2     | Media request portals                            |
 | [[Dashboards]]            | 3     | Application dashboards                           |
-| [[Utilities]]             | 9     | Docker management, automation tools              |
+| [[Utilities]]             | 10    | Docker management, automation tools              |
 | [[VPN]]                   | 1     | VPN client container                             |
 | [[Monitoring]]            | 4     | Logging and monitoring tools                     |
 | [[Infrastructure]]        | 10    | Reverse proxy, tunnels, auth                     |
@@ -94,6 +94,7 @@ easiarr supports **47 applications** across **10 categories**, providing a compl
 | **Portainer**    | Docker container management UI         | 9000 | [[Utilities#portainer]]    |
 | **Huntarr**      | Missing content manager for \*arr apps | 9705 | [[Utilities#huntarr]]      |
 | **Unpackerr**    | Archive extraction for \*arr apps      | 5656 | [[Utilities#unpackerr]]    |
+| **Maintainerr**  | Automated media cleanup manager        | 6246 | [[Utilities#maintainerr]]  |
 | **FileBot**      | Media file renaming and automator      | 5452 | [[Utilities#filebot]]      |
 | **Chromium**     | Web browser for secure remote browsing | 3000 | [[Utilities#chromium]]     |
 | **Guacamole**    | Clientless remote desktop gateway      | 8080 | [[Utilities#guacamole]]    |
